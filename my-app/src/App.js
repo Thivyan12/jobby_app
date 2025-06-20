@@ -48,7 +48,7 @@ const salaryRangesList = [
 
 const App = () => (
   <Routes>
-    <Route path="/login" element={<LoginForm />} />
+    {/*<Route path="/login" element={<LoginForm />} />*/}
     <Route path="/" element={<ProtectedRoute><Home /></ProtectedRoute>} />
     <Route path="/jobs" element={<ProtectedRoute><Jobs /></ProtectedRoute>} />
     <Route path="/jobs/:id" element={<ProtectedRoute><JobDetailedViewWrapper /></ProtectedRoute>} />
